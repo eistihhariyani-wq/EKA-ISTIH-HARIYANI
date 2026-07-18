@@ -1,0 +1,8 @@
+{
+  "name": "Remix: RPP Generator",
+  "description": "Aplikasi pembuat RPP (Rencana Pelaksanaan Pembelajaran) / Modul Ajar Pembelajaran Mendalam dengan Insersi KBC otomatis berbasis AI, serta mendukung ekspor ke dokumen Word.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
